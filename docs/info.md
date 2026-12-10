@@ -9,11 +9,11 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+It is a very inaccurate simulation of some physical phenomena. Things on different lines don't even meet up and then some physical magic happens!
 
 ## How to test
 
-Explain how to use your project
+Just wait and see if it works. The waves look like fake combinations.
 
 ## External hardware
 
